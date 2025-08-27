@@ -1,5 +1,5 @@
-import class Character {} from './domain.js';
-export { readGameSaving, writeGameSaving };
+import Character from './domain';
+
 
 export default class Game {
     start() {
@@ -10,8 +10,6 @@ export default class Game {
 export class GameSavingData {
 }
 
-function readGameSaving() {
-}
+export function readGameSaving() {}
 
-function writeGameSaving() {
-}
+export function writeGameSaving() {}
